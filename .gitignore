@@ -7,6 +7,8 @@
 # 01-open-claude-here
 !01-open-claude-here/
 !01-open-claude-here/README.md
+!01-open-claude-here/install_claude_menu.reg
+!01-open-claude-here/uninstall_claude_menu.reg
 
 # 안전장치: 허용된 폴더 안에서도 비밀 파일은 항상 제외
 .env
