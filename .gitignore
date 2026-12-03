@@ -1,0 +1,15 @@
+# 이 저장소는 배포용 파일만 공개한다.
+# 먼저 전부 제외한 뒤, 올릴 파일만 다시 포함한다.
+*
+!.gitignore
+!README.md
+
+# 01-open-claude-here
+!01-open-claude-here/
+!01-open-claude-here/README.md
+
+# 안전장치: 허용된 폴더 안에서도 비밀 파일은 항상 제외
+.env
+.env.*
+*.key
+*.pem
